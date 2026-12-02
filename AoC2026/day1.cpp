@@ -14,7 +14,7 @@ void part2() {
     while (file >> id) {
         map[id]++;
     }
-    int INT_MAX = 1000000;
+    // int INT_MAX = 1000000;
     long m1[]{0,INT_MAX};
     long m2[]{0,INT_MAX};
     long m3[]{0,INT_MAX};
